@@ -1,0 +1,20 @@
+site_name: TaskFlow Docs
+theme:
+  name: material
+
+markdown_extensions:
+  - admonition                # выноски !!! note, !!! tip, !!! warning
+  - pymdownx.details          # сворачиваемые блоки ???
+  - pymdownx.superfences      # вложенные блоки кода (нужно для вкладок)
+  - pymdownx.tabbed:          # вкладки === "Имя"
+      alternate_style: true   # современный стиль вкладок (рекомендуется)
+  - pymdownx.tasklist:        # чек-листы - [ ] / - [x]
+      custom_checkbox: true
+nav:
+  - QA Documentation Style Guide: QA.md
+  - Define the purpose and structure: 1.md
+  - Use clear and consistent language: 2.md
+  - Write executable test procedures: 3.md
+  - Document defects and evidence: 4.md
+  - Format technical information: 5.md
+  - Maintain and review documentation: 6.md
